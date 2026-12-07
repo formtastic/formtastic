@@ -13,8 +13,7 @@ Gem::Specification.new do |s|
   s.description = %q{A Rails form builder plugin/gem with semantically rich and accessible markup}
   s.license     = 'MIT'
 
-  s.files         = `git ls-files`.split("\n")
-  s.test_files    = `git ls-files -- {test,spec,features}/*`.split("\n")
+  s.files         = `git ls-files -- lib .yardopts MIT-LICENSE README.md`.split("\n")
   s.executables   = []
   s.require_paths = ["lib"]
 
